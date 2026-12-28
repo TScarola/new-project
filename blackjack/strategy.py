@@ -188,6 +188,7 @@ def _lookup(cards: list[int], dealer: int, h17: bool, true_count: float | None) 
         index = cell(HARD_INDEX, HARD_INDEX_H17, total)
         surrender_index = cell(SURRENDER_INDEX, SURRENDER_INDEX_H17, total)
 
+    assert code is not None, f"no chart entry for {cards} vs {dealer}"
     if true_count is None:
         return code
     surrender = code[0] == "R"
